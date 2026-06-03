@@ -61,7 +61,3 @@ npm run dev
 ## Supabase Setup
 
 Run `supabase/seed.sql` in the Supabase SQL Editor to create and seed the `courses` table.
-
-## Deployment
-
-Deploy to Vercel and add env vars in project settings.
